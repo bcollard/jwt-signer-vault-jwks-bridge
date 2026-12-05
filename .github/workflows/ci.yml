@@ -63,7 +63,7 @@ jobs:
         with:
           go-version-file: go.mod
           cache: true
-      - uses: helm/kind-action@v1.12.0
+      - uses: helm/kind-action@ea822c7bf1874f08e5a491df991c228edffc3376 # v1.15.2
         if: steps.license.outputs.skip != 'true'
         with:
           cluster_name: jwks-bridge-e2e
