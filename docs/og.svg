@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <!-- Social card (og:image). Source for og.png: rsvg-convert docs/og.svg -o docs/og.png -->
+  <rect width="1200" height="630" fill="#f7f8fc"/>
+  <rect width="1200" height="14" fill="#3a46c4"/>
+  <g transform="translate(80 92) scale(1.75)">
+  <rect width="64" height="64" rx="14" fill="#3a46c4"/>
+  
+  <circle cx="22" cy="24" r="9" fill="none" stroke="#ffffff" stroke-width="4"/>
+  
+  <path d="M29 30 L46 47 M40 41 L45 36 M44 45 L49 40" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  
+  <path d="M10 54 Q32 40 54 54" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+</g>
+  <text x="222" y="170" font-size="64" font-weight="700" fill="#3a46c4">jwks-bridge</text>
+  <text x="80" y="330" font-size="50" font-weight="700" fill="#14171a">Vault keys for the Kong jwt-signer plugin</text>
+  <text x="80" y="400" font-size="30" fill="#4a5160">Sign on every data plane with a Vault-stored key; publish the JWKS through Kong.</text>
+  <text x="80" y="570" font-size="26" fill="#3a46c4">bcollard.github.io/jwt-signer-vault-jwks-bridge</text>
+</svg>
