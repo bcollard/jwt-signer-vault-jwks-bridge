@@ -1,5 +1,5 @@
 # Local and e2e builds. Releases use Dockerfile.release with binaries built by GoReleaser.
-FROM golang:1.27.2 AS build
+FROM golang:1.27.4 AS build
 ARG TARGETOS TARGETARCH VERSION=dev COMMIT=none
 WORKDIR /src
 COPY go.mod go.sum ./
